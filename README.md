@@ -22,7 +22,7 @@
 
 <img width="1490" height="855" alt="Снимок экрана 2026-07-05 234401" src="https://github.com/user-attachments/assets/95fcd45c-acc1-43ab-bc4a-e6dd5f076116" />
 
-### Графики в Python (выборочно)
+### Визуализация в Python
 
 <img width="852" height="701" alt="Снимок экрана 2026-07-05 235304" src="https://github.com/user-attachments/assets/c053e572-de42-4c7b-a71c-b93f05e0a5b2" />
 
